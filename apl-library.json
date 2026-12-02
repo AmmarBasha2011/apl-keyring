@@ -1,0 +1,18 @@
+{
+  "name": "keyring",
+  "version": "1.0.0",
+  "title": "مكتبة keyring للغة APL",
+  "description": "مخزن كلمات المرور. كلمات عربية للغة APL تلف حزمة keyring.",
+  "entry": "keyring_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "keyring"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "keyring"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-keyring"
+}
